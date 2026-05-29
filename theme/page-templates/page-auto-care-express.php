@@ -99,14 +99,14 @@ $ac = nm_branch( 'autocare' );
                     </div>
                     <div class="p-6 space-y-4">
                         <?php
-          $features = [
-            [ 'icon' => '🔧', 'title' => __( 'Trained Mechanics',   'nezer-motors' ), 'desc' => __( 'Skilled technicians experienced across all vehicle makes.', 'nezer-motors' ) ],
-            [ 'icon' => '⚙️', 'title' => __( 'Engine Specialists',  'nezer-motors' ), 'desc' => __( 'From minor repairs to full overhauls, we handle it all.',  'nezer-motors' ) ],
-            [ 'icon' => '🛡️', 'title' => __( 'Genuine Parts',       'nezer-motors' ), 'desc' => __( 'Quality components for lasting, reliable repairs.',         'nezer-motors' ) ],
-            [ 'icon' => '📋', 'title' => __( 'Honest Assessment',   'nezer-motors' ), 'desc' => __( 'Clear diagnosis before any work begins — no surprises.',   'nezer-motors' ) ],
-          ];
-          foreach ( $features as $f ) :
-          ?>
+                        $features = [
+                            [ 'icon' => '🔧', 'title' => __( 'Trained Mechanics',   'nezer-motors' ), 'desc' => __( 'Skilled technicians experienced across all vehicle makes.', 'nezer-motors' ) ],
+                            [ 'icon' => '⚙️', 'title' => __( 'Engine Specialists',  'nezer-motors' ), 'desc' => __( 'From minor repairs to full overhauls, we handle it all.',  'nezer-motors' ) ],
+                            [ 'icon' => '🛡️', 'title' => __( 'Genuine Parts',       'nezer-motors' ), 'desc' => __( 'Quality components for lasting, reliable repairs.',         'nezer-motors' ) ],
+                            [ 'icon' => '📋', 'title' => __( 'Honest Assessment',   'nezer-motors' ), 'desc' => __( 'Clear diagnosis before any work begins — no surprises.',   'nezer-motors' ) ],
+                        ];
+                        foreach ( $features as $f ) :
+                        ?>
                         <div class="flex items-start gap-3">
                             <div class="w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0"
                                 style="background:rgba(37,99,235,0.25)" aria-hidden="true">
@@ -155,17 +155,17 @@ $ac = nm_branch( 'autocare' );
             </div>
 
             <?php
-    $services = [
-      [ 'icon' => '🔧', 'title' => __( 'Mechanical Repairs', 'nezer-motors' ), 'desc' => __( 'Comprehensive mechanical repair service for all vehicle types and brands.', 'nezer-motors' ),
-        'items' => [ __( 'Engine diagnostics', 'nezer-motors' ), __( 'Component replacement', 'nezer-motors' ), __( 'Cooling system repairs', 'nezer-motors' ), __( 'Electrical fault finding', 'nezer-motors' ) ] ],
-      [ 'icon' => '⚙️', 'title' => __( 'Engine Overhaul', 'nezer-motors' ), 'desc' => __( 'Full engine rebuilds and top-end overhauls to restore performance and longevity.', 'nezer-motors' ),
-        'items' => [ __( 'Top-end overhaul', 'nezer-motors' ), __( 'Full engine rebuild', 'nezer-motors' ), __( 'Gasket replacement', 'nezer-motors' ), __( 'Timing belt service', 'nezer-motors' ) ] ],
-      [ 'icon' => '🚗', 'title' => __( 'Suspension', 'nezer-motors' ), 'desc' => __( 'Full suspension inspection, diagnosis and component replacement for a smooth ride.', 'nezer-motors' ),
-        'items' => [ __( 'Ball joint replacement', 'nezer-motors' ), __( 'Control arm service', 'nezer-motors' ), __( 'Steering linkage', 'nezer-motors' ), __( 'Bushing replacement', 'nezer-motors' ) ] ],
-      [ 'icon' => '🏎️', 'title' => __( 'Shocks', 'nezer-motors' ), 'desc' => __( 'Shock absorber diagnosis and replacement for safety, comfort and vehicle control.', 'nezer-motors' ),
-        'items' => [ __( 'Shock absorber testing', 'nezer-motors' ), __( 'Front & rear replacement', 'nezer-motors' ), __( 'Strut replacement', 'nezer-motors' ), __( 'Ride height check', 'nezer-motors' ) ] ],
-    ];
-    ?>
+            $services = [
+            [ 'icon' => '🔧', 'title' => __( 'Mechanical Repairs', 'nezer-motors' ), 'desc' => __( 'Comprehensive mechanical repair service for all vehicle types and brands.', 'nezer-motors' ),
+                'items' => [ __( 'Engine diagnostics', 'nezer-motors' ), __( 'Component replacement', 'nezer-motors' ), __( 'Cooling system repairs', 'nezer-motors' ), __( 'Electrical fault finding', 'nezer-motors' ) ] ],
+            [ 'icon' => '⚙️', 'title' => __( 'Engine Overhaul', 'nezer-motors' ), 'desc' => __( 'Full engine rebuilds and top-end overhauls to restore performance and longevity.', 'nezer-motors' ),
+                'items' => [ __( 'Top-end overhaul', 'nezer-motors' ), __( 'Full engine rebuild', 'nezer-motors' ), __( 'Gasket replacement', 'nezer-motors' ), __( 'Timing belt service', 'nezer-motors' ) ] ],
+            [ 'icon' => '🚗', 'title' => __( 'Suspension', 'nezer-motors' ), 'desc' => __( 'Full suspension inspection, diagnosis and component replacement for a smooth ride.', 'nezer-motors' ),
+                'items' => [ __( 'Ball joint replacement', 'nezer-motors' ), __( 'Control arm service', 'nezer-motors' ), __( 'Steering linkage', 'nezer-motors' ), __( 'Bushing replacement', 'nezer-motors' ) ] ],
+            [ 'icon' => '🏎️', 'title' => __( 'Shocks', 'nezer-motors' ), 'desc' => __( 'Shock absorber diagnosis and replacement for safety, comfort and vehicle control.', 'nezer-motors' ),
+                'items' => [ __( 'Shock absorber testing', 'nezer-motors' ), __( 'Front & rear replacement', 'nezer-motors' ), __( 'Strut replacement', 'nezer-motors' ), __( 'Ride height check', 'nezer-motors' ) ] ],
+            ];
+            ?>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" data-animate-stagger>
                 <?php foreach ( $services as $svc ) : ?>
                 <article class="nm-card p-6 rounded-2xl group cursor-default">
@@ -204,9 +204,7 @@ $ac = nm_branch( 'autocare' );
                     class="font-heading text-4xl sm:text-5xl font-700 text-gray-900 dark:text-white">
                     <?php esc_html_e( 'Our Work', 'nezer-motors' ); ?></h2>
                 <p class="font-body mt-4 max-w-xl mx-auto text-gray-500 dark:text-white/60">
-                    <?php esc_html_e( 'Photos from the AutoCare Express workshop. Add images to ', 'nezer-motors' ); ?>
-                    <code
-                        class="text-xs px-1.5 py-0.5 rounded bg-blue-50 dark:bg-white/10 text-blue-700 dark:text-blue-300">assets/img/autocare/</code>
+                    <?php esc_html_e( 'Photos from the AutoCare Express workshop.', 'nezer-motors' ); ?>
                 </p>
             </div>
             <?php nm_gallery_grid( 'autocare', 'nm-gallery-ac' ); ?>

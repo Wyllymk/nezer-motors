@@ -206,9 +206,7 @@ $qf = nm_branch( 'qwikfix' );
                     class="font-heading text-4xl sm:text-5xl font-700 text-gray-900 dark:text-white">
                     <?php esc_html_e( 'Our Work', 'nezer-motors' ); ?></h2>
                 <p class="font-body mt-4 max-w-xl mx-auto text-gray-500 dark:text-white/60">
-                    <?php esc_html_e( 'Photos from the QwikFix bay at Shell Kingongo. Add images to ', 'nezer-motors' ); ?>
-                    <code
-                        class="text-xs px-1.5 py-0.5 rounded bg-red-50 dark:bg-white/10 text-red-700 dark:text-red-300">assets/img/qwikfix/</code>
+                    <?php esc_html_e( 'Photos from the QwikFix bay at Shell Kingongo.', 'nezer-motors' ); ?>
                 </p>
             </div>
             <?php nm_gallery_grid( 'qwikfix', 'nm-gallery-qf' ); ?>

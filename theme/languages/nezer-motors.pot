@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-05-18T12:16:33+00:00\n"
+"POT-Creation-Date: 2026-05-29T10:33:28+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: nezer-motors\n"
@@ -41,27 +41,27 @@ msgstr ""
 msgid "https://wilsondevops.com/"
 msgstr ""
 
-#: theme/404.php:45
+#: theme/404.php:43
 msgid "Looks like you took a wrong turn."
 msgstr ""
 
-#: theme/404.php:48
+#: theme/404.php:46
 msgid "The page you are looking for doesn't exist or may have been moved. Let us help you get back on track."
 msgstr ""
 
-#: theme/404.php:52
+#: theme/404.php:50
 msgid "404 navigation shortcuts"
 msgstr ""
 
-#: theme/404.php:60
+#: theme/404.php:58
 msgid "Go Home"
 msgstr ""
 
 #. Template Name of the theme
-#: theme/404.php:65
-#: theme/404.php:98
+#: theme/404.php:63
+#: theme/404.php:96
 #: theme/inc/utilities.php:25
-#: theme/inc/utilities.php:488
+#: theme/inc/utilities.php:561
 #: theme/page-templates/page-about.php:126
 #: theme/page-templates/page-about.php:232
 #: theme/page-templates/page-coming-soon.php:715
@@ -70,54 +70,54 @@ msgid "AutoCare Express"
 msgstr ""
 
 #. Template Name of the theme
-#: theme/404.php:70
-#: theme/404.php:118
+#: theme/404.php:68
+#: theme/404.php:116
 #: theme/front-page.php:183
 #: theme/front-page.php:471
 #: theme/inc/utilities.php:46
-#: theme/inc/utilities.php:493
+#: theme/inc/utilities.php:566
 #: theme/page-templates/page-about.php:165
 #: theme/page-templates/page-about.php:234
 #: theme/page-templates/page-coming-soon.php:729
 msgid "QwikFix"
 msgstr ""
 
-#: theme/404.php:74
+#: theme/404.php:72
 #: theme/front-page.php:719
 #: theme/page-templates/page-about.php:230
 msgid "Contact Us"
 msgstr ""
 
-#: theme/404.php:81
+#: theme/404.php:79
 msgid "Or call us directly"
 msgstr ""
 
-#: theme/404.php:87
-#: theme/page-templates/page-contact.php:59
+#: theme/404.php:85
+#: theme/page-templates/page-contact.php:52
 #, php-format
 msgid "Call AutoCare Express on %s"
 msgstr ""
 
-#: theme/404.php:107
-#: theme/page-templates/page-contact.php:77
+#: theme/404.php:105
+#: theme/page-templates/page-contact.php:70
 #, php-format
 msgid "Call QwikFix on %s"
 msgstr ""
 
-#: theme/404.php:127
-#: theme/page-templates/page-contact.php:95
-#: theme/page-templates/page-contact.php:380
+#: theme/404.php:125
+#: theme/page-templates/page-contact.php:88
+#: theme/page-templates/page-contact.php:378
 msgid "Chat with Nezer Motors on WhatsApp"
 msgstr ""
 
-#: theme/404.php:138
+#: theme/404.php:136
 #: theme/page-templates/page-coming-soon.php:744
-#: theme/page-templates/page-contact.php:105
+#: theme/page-templates/page-contact.php:98
 msgid "WhatsApp"
 msgstr ""
 
-#: theme/404.php:139
-#: theme/page-templates/page-contact.php:107
+#: theme/404.php:137
+#: theme/page-templates/page-contact.php:100
 msgid "0733 204 672"
 msgstr ""
 
@@ -178,7 +178,7 @@ msgstr ""
 
 #: theme/front-page.php:76
 #: theme/front-page.php:131
-#: theme/page-templates/page-auto-care-express.php:159
+#: theme/page-templates/page-auto-care-express.php:151
 msgid "Our Services"
 msgstr ""
 
@@ -203,7 +203,7 @@ msgid "Done Right."
 msgstr ""
 
 #: theme/front-page.php:125
-#: theme/page-templates/page-qwik-fix.php:61
+#: theme/page-templates/page-qwik-fix.php:53
 msgid "Wheel balancing, alignment, oil change, batteries, tyre sales and car accessories at Shell Service Station, Nyeri-Nyahururu Road."
 msgstr ""
 
@@ -213,7 +213,7 @@ msgstr ""
 
 #: theme/front-page.php:176
 #: theme/front-page.php:471
-#: theme/page-templates/page-auto-care-express.php:54
+#: theme/page-templates/page-auto-care-express.php:46
 msgid "AutoCare"
 msgstr ""
 
@@ -230,21 +230,22 @@ msgstr ""
 #: theme/front-page.php:219
 #: theme/front-page.php:321
 #: theme/page-templates/page-coming-soon.php:664
-#: theme/page-templates/page-contact.php:181
+#: theme/page-templates/page-contact.php:174
 msgid "Hours"
 msgstr ""
 
 #: theme/front-page.php:220
 #: theme/front-page.php:322
-#: theme/inc/mail.php:74
-#: theme/page-templates/page-contact.php:182
+#: theme/inc/admin-contact.php:740
+#: theme/inc/mail.php:244
+#: theme/page-templates/page-contact.php:175
 msgid "Phone"
 msgstr ""
 
 #: theme/front-page.php:270
 #: theme/front-page.php:372
-#: theme/template-parts/layout/footer-content.php:161
-#: theme/template-parts/layout/footer-content.php:232
+#: theme/template-parts/layout/footer-content.php:159
+#: theme/template-parts/layout/footer-content.php:230
 msgid "Services"
 msgstr ""
 
@@ -261,8 +262,8 @@ msgid "Book Now"
 msgstr ""
 
 #: theme/front-page.php:400
-#: theme/page-templates/page-auto-care-express.php:146
-#: theme/page-templates/page-qwik-fix.php:144
+#: theme/page-templates/page-auto-care-express.php:138
+#: theme/page-templates/page-qwik-fix.php:136
 msgid "Scroll"
 msgstr ""
 
@@ -300,7 +301,7 @@ msgstr ""
 
 #: theme/front-page.php:457
 #: theme/inc/utilities.php:35
-#: theme/page-templates/page-auto-care-express.php:167
+#: theme/page-templates/page-auto-care-express.php:159
 msgid "Mechanical Repairs"
 msgstr ""
 
@@ -310,7 +311,7 @@ msgstr ""
 
 #: theme/front-page.php:458
 #: theme/inc/utilities.php:36
-#: theme/page-templates/page-auto-care-express.php:169
+#: theme/page-templates/page-auto-care-express.php:161
 msgid "Engine Overhaul"
 msgstr ""
 
@@ -320,7 +321,7 @@ msgstr ""
 
 #: theme/front-page.php:459
 #: theme/inc/utilities.php:37
-#: theme/page-templates/page-auto-care-express.php:171
+#: theme/page-templates/page-auto-care-express.php:163
 msgid "Suspension"
 msgstr ""
 
@@ -331,7 +332,7 @@ msgstr ""
 #: theme/front-page.php:460
 #: theme/inc/utilities.php:38
 #: theme/inc/utilities.php:109
-#: theme/page-templates/page-auto-care-express.php:173
+#: theme/page-templates/page-auto-care-express.php:165
 msgid "Shocks"
 msgstr ""
 
@@ -341,7 +342,7 @@ msgstr ""
 
 #: theme/front-page.php:461
 #: theme/inc/utilities.php:56
-#: theme/page-templates/page-qwik-fix.php:165
+#: theme/page-templates/page-qwik-fix.php:157
 msgid "Wheel Balancing"
 msgstr ""
 
@@ -350,41 +351,41 @@ msgid "Dynamic balancing for all tyre sizes to eliminate vibration."
 msgstr ""
 
 #: theme/front-page.php:462
-#: theme/page-templates/page-qwik-fix.php:167
+#: theme/page-templates/page-qwik-fix.php:159
 msgid "Wheel Alignment"
 msgstr ""
 
 #: theme/front-page.php:462
-#: theme/page-templates/page-qwik-fix.php:167
+#: theme/page-templates/page-qwik-fix.php:159
 msgid "Computerised 4-wheel alignment for saloons and SUVs."
 msgstr ""
 
 #: theme/front-page.php:463
 #: theme/inc/utilities.php:58
-#: theme/page-templates/page-qwik-fix.php:169
+#: theme/page-templates/page-qwik-fix.php:161
 msgid "Oil Change"
 msgstr ""
 
 #: theme/front-page.php:463
-#: theme/page-templates/page-qwik-fix.php:169
+#: theme/page-templates/page-qwik-fix.php:161
 msgid "Engine oil and filter service using quality-approved products."
 msgstr ""
 
 #: theme/front-page.php:464
 #: theme/inc/utilities.php:59
 #: theme/inc/utilities.php:101
-#: theme/page-templates/page-qwik-fix.php:171
+#: theme/page-templates/page-qwik-fix.php:163
 msgid "Batteries"
 msgstr ""
 
 #: theme/front-page.php:464
-#: theme/page-templates/page-qwik-fix.php:171
+#: theme/page-templates/page-qwik-fix.php:163
 msgid "Battery testing, supply and professional fitting for all vehicles."
 msgstr ""
 
 #: theme/front-page.php:465
 #: theme/inc/utilities.php:60
-#: theme/page-templates/page-qwik-fix.php:173
+#: theme/page-templates/page-qwik-fix.php:165
 msgid "Tyre Sales"
 msgstr ""
 
@@ -394,7 +395,7 @@ msgstr ""
 
 #: theme/front-page.php:466
 #: theme/inc/utilities.php:61
-#: theme/page-templates/page-qwik-fix.php:175
+#: theme/page-templates/page-qwik-fix.php:167
 msgid "Car Accessories"
 msgstr ""
 
@@ -492,7 +493,8 @@ msgid "Footer Menu"
 msgstr ""
 
 #: theme/functions.php:148
-#: theme/page-templates/page-contact.php:365
+#: theme/inc/admin-contact.php:267
+#: theme/page-templates/page-contact.php:363
 msgid "Sending…"
 msgstr ""
 
@@ -505,7 +507,8 @@ msgid "Something went wrong. Please try again or call us directly."
 msgstr ""
 
 #: theme/functions.php:151
-#: theme/inc/custom-functions.php:59
+#: theme/inc/ajax-contact.php:77
+#: theme/inc/ajax-contact.php:123
 msgid "Please fill in all required fields."
 msgstr ""
 
@@ -513,58 +516,587 @@ msgstr ""
 msgid "Skip to content"
 msgstr ""
 
-#: theme/inc/custom-functions.php:46
-msgid "Security check failed. Please refresh and try again."
+#: theme/inc/admin-contact.php:119
+#: theme/inc/admin-contact.php:120
+msgid "Contact Forms"
 msgstr ""
 
-#: theme/inc/custom-functions.php:62
-msgid "Please enter a valid email address."
+#: theme/inc/admin-contact.php:127
+#: theme/inc/admin-contact.php:720
+msgid "All Submissions"
 msgstr ""
 
-#: theme/inc/custom-functions.php:67
-msgid "Message sent!"
+#: theme/inc/admin-contact.php:128
+msgid "Settings"
 msgstr ""
 
-#: theme/inc/custom-functions.php:85
-msgid "Thank you! Your message has been sent. We will get back to you shortly."
+#: theme/inc/admin-contact.php:256
+msgid "Delete this submission permanently? This cannot be undone."
 msgstr ""
 
-#: theme/inc/custom-functions.php:89
-msgid "Message could not be sent. Please call us directly."
+#: theme/inc/admin-contact.php:270
+msgid "Email sent!"
 msgstr ""
 
-#. translators: %s = branch name
-#: theme/inc/mail.php:23
-#, php-format
-msgid "[Nezer Motors] New Enquiry — %s"
+#: theme/inc/admin-contact.php:273
+#: theme/inc/admin-contact.php:815
+msgid "Admin notification sent"
 msgstr ""
 
-#: theme/inc/mail.php:47
-msgid "Thank you for contacting Nezer Motors"
+#: theme/inc/admin-contact.php:273
+#: theme/inc/admin-contact.php:830
+msgid "Auto-reply sent to customer"
 msgstr ""
 
-#: theme/inc/mail.php:72
+#: theme/inc/admin-contact.php:275
+msgid "Send failed. Check server mail settings."
+msgstr ""
+
+#: theme/inc/admin-contact.php:278
+msgid "Request failed."
+msgstr ""
+
+#: theme/inc/admin-contact.php:286
+#: theme/inc/admin-contact.php:310
+msgid "Status updated."
+msgstr ""
+
+#: theme/inc/admin-contact.php:287
+#: theme/inc/admin-contact.php:311
+msgid "Update failed."
+msgstr ""
+
+#: theme/inc/admin-contact.php:298
+msgid "Saved."
+msgstr ""
+
+#: theme/inc/admin-contact.php:301
+msgid "Save failed."
+msgstr ""
+
+#: theme/inc/admin-contact.php:343
+#: theme/inc/mail.php:242
 msgid "Name"
 msgstr ""
 
-#: theme/inc/mail.php:73
-#: theme/page-templates/page-contact.php:183
-msgid "Email"
+#: theme/inc/admin-contact.php:344
+msgid "Email / Phone"
 msgstr ""
 
-#: theme/inc/mail.php:74
-msgid "Not provided"
-msgstr ""
-
-#: theme/inc/mail.php:75
+#: theme/inc/admin-contact.php:345
+#: theme/inc/admin-contact.php:743
+#: theme/inc/mail.php:245
 msgid "Branch"
 msgstr ""
 
-#: theme/inc/mail.php:76
+#: theme/inc/admin-contact.php:346
+#: theme/inc/admin-contact.php:778
+#: theme/page-templates/page-contact.php:337
+msgid "Message"
+msgstr ""
+
+#: theme/inc/admin-contact.php:347
+#: theme/inc/admin-contact.php:796
+msgid "Status"
+msgstr ""
+
+#: theme/inc/admin-contact.php:348
+msgid "Emails"
+msgstr ""
+
+#: theme/inc/admin-contact.php:349
+msgid "Received"
+msgstr ""
+
+#: theme/inc/admin-contact.php:368
+msgid "Mark as Read"
+msgstr ""
+
+#: theme/inc/admin-contact.php:369
+msgid "Mark as Replied"
+msgstr ""
+
+#: theme/inc/admin-contact.php:370
+msgid "Mark as New"
+msgstr ""
+
+#: theme/inc/admin-contact.php:371
+msgid "Mark as Spam"
+msgstr ""
+
+#: theme/inc/admin-contact.php:372
+msgid "Archive"
+msgstr ""
+
+#: theme/inc/admin-contact.php:373
+msgid "Export as CSV"
+msgstr ""
+
+#: theme/inc/admin-contact.php:374
+msgid "Delete Permanently"
+msgstr ""
+
+#: theme/inc/admin-contact.php:388
+msgid "All"
+msgstr ""
+
+#: theme/inc/admin-contact.php:389
+#: theme/inc/admin-contact.php:471
+#: theme/inc/admin-contact.php:635
+msgid "New"
+msgstr ""
+
+#: theme/inc/admin-contact.php:390
+#: theme/inc/admin-contact.php:472
+msgid "Read"
+msgstr ""
+
+#: theme/inc/admin-contact.php:391
+#: theme/inc/admin-contact.php:473
+#: theme/inc/admin-contact.php:639
+msgid "Replied"
+msgstr ""
+
+#: theme/inc/admin-contact.php:392
+#: theme/inc/admin-contact.php:474
+#: theme/inc/admin-contact.php:643
+msgid "Spam"
+msgstr ""
+
+#: theme/inc/admin-contact.php:393
+#: theme/inc/admin-contact.php:475
+msgid "Archived"
+msgstr ""
+
+#: theme/inc/admin-contact.php:435
+msgid "Spam score"
+msgstr ""
+
+#: theme/inc/admin-contact.php:441
+msgid "View"
+msgstr ""
+
+#: theme/inc/admin-contact.php:442
+msgid "Delete"
+msgstr ""
+
+#: theme/inc/admin-contact.php:491
+#: theme/inc/admin-contact.php:492
+msgid "Admin"
+msgstr ""
+
+#: theme/inc/admin-contact.php:494
+#: theme/inc/admin-contact.php:495
+msgid "Reply"
+msgstr ""
+
+#: theme/inc/admin-contact.php:502
+msgid "ago"
+msgstr ""
+
+#: theme/inc/admin-contact.php:566
+msgid "Insufficient permissions."
+msgstr ""
+
+#: theme/inc/admin-contact.php:616
+msgid "Contact Form Submissions"
+msgstr ""
+
+#: theme/inc/admin-contact.php:617
+msgid "Export CSV"
+msgstr ""
+
+#: theme/inc/admin-contact.php:621
+msgid "Submission deleted."
+msgstr ""
+
+#: theme/inc/admin-contact.php:624
+#, php-format
+msgid "%d submission(s) updated."
+msgstr ""
+
+#: theme/inc/admin-contact.php:631
+msgid "Total"
+msgstr ""
+
+#: theme/inc/admin-contact.php:656
+msgid "Filter by branch"
+msgstr ""
+
+#: theme/inc/admin-contact.php:658
+msgid "All Branches"
+msgstr ""
+
+#: theme/inc/admin-contact.php:667
+msgid "✕ Clear filters"
+msgstr ""
+
+#: theme/inc/admin-contact.php:674
+msgid "Search submissions"
+msgstr ""
+
+#: theme/inc/admin-contact.php:691
+#: theme/inc/admin-contact.php:1308
+msgid "Submission not found."
+msgstr ""
+
+#: theme/inc/admin-contact.php:721
+#, php-format
+msgid "Submission #%d"
+msgstr ""
+
+#: theme/inc/admin-contact.php:737
+#: theme/inc/mail.php:243
+#: theme/page-templates/page-contact.php:176
+msgid "Email"
+msgstr ""
+
+#: theme/inc/admin-contact.php:746
+#: theme/inc/mail.php:246
 msgid "Vehicle"
 msgstr ""
 
-#: theme/inc/mail.php:76
+#: theme/inc/admin-contact.php:749
+msgid "IP Address"
+msgstr ""
+
+#: theme/inc/admin-contact.php:753
+msgid "Look up ↗"
+msgstr ""
+
+#: theme/inc/admin-contact.php:757
+msgid "Spam Score"
+msgstr ""
+
+#: theme/inc/admin-contact.php:764
+msgid "Honeypot triggered"
+msgstr ""
+
+#: theme/inc/admin-contact.php:769
+msgid "Referrer"
+msgstr ""
+
+#: theme/inc/admin-contact.php:772
+msgid "Last updated"
+msgstr ""
+
+#: theme/inc/admin-contact.php:784
+msgid "User Agent:"
+msgstr ""
+
+#: theme/inc/admin-contact.php:804
+msgid "Update Status"
+msgstr ""
+
+#: theme/inc/admin-contact.php:811
+msgid "Email Actions"
+msgstr ""
+
+#: theme/inc/admin-contact.php:817
+msgid "Admin notification not sent"
+msgstr ""
+
+#: theme/inc/admin-contact.php:823
+msgid "Resend Admin Notification"
+msgstr ""
+
+#: theme/inc/admin-contact.php:832
+msgid "Auto-reply not sent"
+msgstr ""
+
+#: theme/inc/admin-contact.php:838
+msgid "Resend Auto-Reply to Customer"
+msgstr ""
+
+#: theme/inc/admin-contact.php:845
+msgid "Open in Mail Client"
+msgstr ""
+
+#: theme/inc/admin-contact.php:852
+msgid "Admin Notes"
+msgstr ""
+
+#: theme/inc/admin-contact.php:855
+msgid "Internal notes visible only to admins…"
+msgstr ""
+
+#: theme/inc/admin-contact.php:859
+msgid "Save Note"
+msgstr ""
+
+#: theme/inc/admin-contact.php:868
+msgid "Danger Zone"
+msgstr ""
+
+#: theme/inc/admin-contact.php:873
+msgid "Delete This Submission"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1015
+msgid "No permission."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1048
+msgid "Settings saved."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1061
+#, php-format
+msgid "%d spam submission(s) permanently deleted."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1071
+#, php-format
+msgid "Test email sent to %s."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1072
+msgid "Test email failed. Check your server mail configuration."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1077
+msgid "General"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1078
+msgid "Spam & Security"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1079
+msgid "Branch Overrides"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1080
+msgid "Advanced"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1084
+msgid "Contact Form Settings"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1103
+msgid "Notification Recipients"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1107
+msgid "Comma-separated emails that receive new enquiry notifications. Leave blank to use the WordPress admin email."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1111
+msgid "From Name"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1118
+msgid "From Email"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1122
+msgid "Ensure this matches your authorised sending domain to avoid spam filters."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1126
+msgid "Auto-Reply"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1130
+msgid "Send a confirmation auto-reply email to the customer after they submit the form"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1135
+msgid "Notification Subject"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1139
+msgid "Placeholders: {branch}, {name}"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1143
+msgid "Auto-Reply Subject"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1155
+msgid "Honeypot Field Name"
+msgstr ""
+
+#. translators: %s = current honeypot field name
+#: theme/inc/admin-contact.php:1163
+#, php-format
+msgid "Must match the hidden input name in your form HTML. Current form uses: %s"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1171
+msgid "Rate Limiting"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1173
+msgid "Max"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1176
+msgid "submissions per"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1179
+msgid "minutes, per IP address."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1180
+msgid "Excess submissions receive a rate-limit error message rather than a silent discard."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1184
+msgid "Blocked Emails / Domains"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1187
+msgid "One per line. Exact address (e.g. spam@foo.com) or domain prefix (e.g. @foo.com)."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1191
+msgid "Blocked IP Addresses"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1194
+msgid "One IPv4 or IPv6 address per line."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1198
+msgid "Spam Keywords"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1201
+msgid "One keyword or phrase per line. Case-insensitive. Submissions containing these phrases accumulate spam score."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1205
+msgid "Spam Notifications"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1209
+msgid "Still send admin notification for submissions flagged as spam (so you can review borderline cases)"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1217
+msgid "Override which email address receives notifications for each branch. Leave blank to use the primary recipients."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1220
+msgid "AutoCare Express Recipient"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1226
+msgid "e.g. autocare@nezermotors.com"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1230
+msgid "QwikFix Recipient"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1236
+msgid "e.g. qwikfix@nezermotors.com"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1245
+msgid "Auto-Delete After"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1249
+msgid "days &nbsp;(0 = never auto-delete)"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1250
+msgid "A daily cron job will permanently delete submissions older than this. Spam is deleted after half this period."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1254
+msgid "Test Email"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1257
+msgid "Send Test Email to Admin"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1259
+#, php-format
+msgid "Sends a test email to %s using your current WordPress mail setup."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1263
+msgid "Delete Spam"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1266
+msgid "Permanently delete all spam submissions?"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1267
+msgid "Delete All Spam Submissions Now"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1269
+msgid "Immediately and permanently removes all submissions marked as Spam."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1273
+msgid "Database Table"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1276
+#, php-format
+msgid "Schema version: %s"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1284
+msgid "Save Settings"
+msgstr ""
+
+#: theme/inc/admin-contact.php:1325
+msgid "Invalid type."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1330
+msgid "Email sent successfully."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1331
+msgid "Email failed to send. Check your server mail configuration (e.g. use WP Mail SMTP)."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1345
+msgid "Invalid status value."
+msgstr ""
+
+#: theme/inc/admin-contact.php:1389
+msgid "Once Daily — Nezer Motors"
+msgstr ""
+
+#: theme/inc/ajax-contact.php:78
+#: theme/inc/ajax-contact.php:213
+#: theme/inc/ajax-contact.php:231
+msgid "Thank you! Your message has been sent. We will get back to you shortly."
+msgstr ""
+
+#: theme/inc/ajax-contact.php:79
+msgid "Message could not be sent. Please call us directly."
+msgstr ""
+
+#: theme/inc/ajax-contact.php:101
+msgid "Security check failed. Please refresh the page and try again."
+msgstr ""
+
+#: theme/inc/ajax-contact.php:129
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: theme/inc/ajax-contact.php:151
+msgid "Too many submissions. Please wait a few minutes before trying again."
+msgstr ""
+
+#: theme/inc/mail.php:244
+msgid "Not provided"
+msgstr ""
+
+#: theme/inc/mail.php:246
 msgid "Not specified"
 msgstr ""
 
@@ -830,58 +1362,53 @@ msgstr ""
 msgid "Brand partners"
 msgstr ""
 
-#: theme/inc/utilities.php:287
+#: theme/inc/utilities.php:331
 msgid "AutoCare Express workshop photos"
 msgstr ""
 
-#: theme/inc/utilities.php:288
+#: theme/inc/utilities.php:332
 msgid "QwikFix service bay photos"
 msgstr ""
 
-#. translators: %1$s = branch name, %2$d = photo number
-#: theme/inc/utilities.php:299
+#: theme/inc/utilities.php:359
 #, php-format
 msgid "%1$s — photo %2$d"
 msgstr ""
 
-#: theme/inc/utilities.php:315
-msgid "Photo"
-msgstr ""
-
-#: theme/inc/utilities.php:332
+#: theme/inc/utilities.php:405
 msgid "Photo lightbox"
 msgstr ""
 
-#: theme/inc/utilities.php:334
+#: theme/inc/utilities.php:407
 msgid "Previous photo"
 msgstr ""
 
-#: theme/inc/utilities.php:344
+#: theme/inc/utilities.php:417
 msgid "Close lightbox"
 msgstr ""
 
-#: theme/inc/utilities.php:345
+#: theme/inc/utilities.php:418
 msgid "Close ✕"
 msgstr ""
 
-#: theme/inc/utilities.php:350
+#: theme/inc/utilities.php:423
 msgid "Next photo"
 msgstr ""
 
-#: theme/inc/utilities.php:478
+#: theme/inc/utilities.php:551
 msgid "Home"
 msgstr ""
 
 #. Template Name of the theme
-#: theme/inc/utilities.php:483
+#: theme/inc/utilities.php:556
 #: theme/page-templates/page-about.php:35
-#: theme/template-parts/layout/footer-content.php:260
+#: theme/template-parts/layout/footer-content.php:258
 msgid "About"
 msgstr ""
 
-#: theme/inc/utilities.php:498
-#: theme/page-templates/page-contact.php:40
-#: theme/template-parts/layout/footer-content.php:266
+#: theme/inc/utilities.php:571
+#: theme/page-templates/page-contact.php:33
+#: theme/template-parts/layout/footer-content.php:264
 msgid "Contact"
 msgstr ""
 
@@ -993,191 +1520,183 @@ msgstr ""
 msgid "Contact either branch directly or send us a message."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:16
-msgid "AutoCare Express Nyeri | Mechanical Repairs, Engine Overhaul, Suspension & Shocks"
-msgstr ""
-
-#: theme/page-templates/page-auto-care-express.php:17
-msgid "AutoCare Express — professional mechanical repairs, engine overhaul, suspension and shocks at Kingongo, Opposite GK Prison, Nyeri. Call 0733 204 672. Mon–Sat 8AM–5PM."
-msgstr ""
-
-#: theme/page-templates/page-auto-care-express.php:49
-#: theme/page-templates/page-qwik-fix.php:50
+#: theme/page-templates/page-auto-care-express.php:41
+#: theme/page-templates/page-qwik-fix.php:42
 msgid "Open Mon–Sat"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:56
+#: theme/page-templates/page-auto-care-express.php:48
 msgid "Express"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:57
+#: theme/page-templates/page-auto-care-express.php:49
 msgid "Nyeri"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:60
+#: theme/page-templates/page-auto-care-express.php:52
 msgid "Mechanical repairs, engine overhaul, suspension and shocks — professional care for your vehicle at Kingongo, Nyeri."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:70
+#: theme/page-templates/page-auto-care-express.php:62
 msgid "Book a Service"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:105
+#: theme/page-templates/page-auto-care-express.php:97
 msgid "Why Choose AutoCare Express"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:111
+#: theme/page-templates/page-auto-care-express.php:103
 msgid "Trained Mechanics"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:111
+#: theme/page-templates/page-auto-care-express.php:103
 msgid "Skilled technicians experienced across all vehicle makes."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:112
+#: theme/page-templates/page-auto-care-express.php:104
 msgid "Engine Specialists"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:112
+#: theme/page-templates/page-auto-care-express.php:104
 msgid "From minor repairs to full overhauls, we handle it all."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:113
+#: theme/page-templates/page-auto-care-express.php:105
 msgid "Genuine Parts"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:113
+#: theme/page-templates/page-auto-care-express.php:105
 msgid "Quality components for lasting, reliable repairs."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:114
+#: theme/page-templates/page-auto-care-express.php:106
 msgid "Honest Assessment"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:114
+#: theme/page-templates/page-auto-care-express.php:106
 msgid "Clear diagnosis before any work begins — no surprises."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:136
+#: theme/page-templates/page-auto-care-express.php:128
 msgid "WhatsApp: 0733 204 672"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:156
-#: theme/page-templates/page-qwik-fix.php:154
+#: theme/page-templates/page-auto-care-express.php:148
+#: theme/page-templates/page-qwik-fix.php:146
 msgid "What We Do"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:161
+#: theme/page-templates/page-auto-care-express.php:153
 msgid "Expert mechanical care for all vehicle makes. We diagnose accurately and fix it right."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:167
+#: theme/page-templates/page-auto-care-express.php:159
 msgid "Comprehensive mechanical repair service for all vehicle types and brands."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:168
+#: theme/page-templates/page-auto-care-express.php:160
 msgid "Engine diagnostics"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:168
+#: theme/page-templates/page-auto-care-express.php:160
 msgid "Component replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:168
+#: theme/page-templates/page-auto-care-express.php:160
 msgid "Cooling system repairs"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:168
+#: theme/page-templates/page-auto-care-express.php:160
 msgid "Electrical fault finding"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:169
+#: theme/page-templates/page-auto-care-express.php:161
 msgid "Full engine rebuilds and top-end overhauls to restore performance and longevity."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:170
+#: theme/page-templates/page-auto-care-express.php:162
 msgid "Top-end overhaul"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:170
+#: theme/page-templates/page-auto-care-express.php:162
 msgid "Full engine rebuild"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:170
+#: theme/page-templates/page-auto-care-express.php:162
 msgid "Gasket replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:170
+#: theme/page-templates/page-auto-care-express.php:162
 msgid "Timing belt service"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:171
+#: theme/page-templates/page-auto-care-express.php:163
 msgid "Full suspension inspection, diagnosis and component replacement for a smooth ride."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:172
+#: theme/page-templates/page-auto-care-express.php:164
 msgid "Ball joint replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:172
+#: theme/page-templates/page-auto-care-express.php:164
 msgid "Control arm service"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:172
+#: theme/page-templates/page-auto-care-express.php:164
 msgid "Steering linkage"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:172
+#: theme/page-templates/page-auto-care-express.php:164
 msgid "Bushing replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:173
+#: theme/page-templates/page-auto-care-express.php:165
 msgid "Shock absorber diagnosis and replacement for safety, comfort and vehicle control."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:174
+#: theme/page-templates/page-auto-care-express.php:166
 msgid "Shock absorber testing"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:174
+#: theme/page-templates/page-auto-care-express.php:166
 msgid "Front & rear replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:174
+#: theme/page-templates/page-auto-care-express.php:166
 msgid "Strut replacement"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:174
+#: theme/page-templates/page-auto-care-express.php:166
 msgid "Ride height check"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:210
-#: theme/page-templates/page-qwik-fix.php:212
+#: theme/page-templates/page-auto-care-express.php:202
+#: theme/page-templates/page-qwik-fix.php:204
 msgid "Gallery"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:213
-#: theme/page-templates/page-qwik-fix.php:215
+#: theme/page-templates/page-auto-care-express.php:205
+#: theme/page-templates/page-qwik-fix.php:207
 msgid "Our Work"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:215
-msgid "Photos from the AutoCare Express workshop. Add images to "
+#: theme/page-templates/page-auto-care-express.php:207
+msgid "Photos from the AutoCare Express workshop."
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:230
+#: theme/page-templates/page-auto-care-express.php:220
 msgid "Visit AutoCare Express Today"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:241
-#: theme/page-templates/page-qwik-fix.php:71
-#: theme/page-templates/page-qwik-fix.php:243
+#: theme/page-templates/page-auto-care-express.php:231
+#: theme/page-templates/page-qwik-fix.php:63
+#: theme/page-templates/page-qwik-fix.php:233
 #, php-format
 msgid "Call: %s"
 msgstr ""
 
-#: theme/page-templates/page-auto-care-express.php:245
-#: theme/page-templates/page-qwik-fix.php:247
+#: theme/page-templates/page-auto-care-express.php:235
+#: theme/page-templates/page-qwik-fix.php:237
 msgid "Send a Message"
 msgstr ""
 
@@ -1268,320 +1787,300 @@ msgstr ""
 msgid "Contact Page"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:16
-msgid "Contact Nezer Motors | AutoCare Express & QwikFix — Nyeri, Kenya"
-msgstr ""
-
-#: theme/page-templates/page-contact.php:17
-msgid "Contact Nezer Motors in Nyeri. AutoCare Express: 0733 204 672 (Kingongo, Opp GK Prison). QwikFix: 0701 104 644 (Shell Station, Nyeri-Nyahururu Road). Email: info@nezermotors.com. Open Mon–Sat 8AM–5PM."
-msgstr ""
-
-#: theme/page-templates/page-contact.php:37
-#: theme/template-parts/layout/header-content.php:102
-#: theme/template-parts/layout/header-content.php:161
+#: theme/page-templates/page-contact.php:30
+#: theme/template-parts/layout/header-content.php:100
+#: theme/template-parts/layout/header-content.php:159
 msgid "Get In Touch"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:43
+#: theme/page-templates/page-contact.php:36
 msgid "Us"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:47
+#: theme/page-templates/page-contact.php:40
 msgid "Reach either branch directly or use the form below. We respond to all enquiries promptly."
 msgstr ""
 
-#: theme/page-templates/page-contact.php:132
+#: theme/page-templates/page-contact.php:125
 msgid "View AutoCare Services"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:147
+#: theme/page-templates/page-contact.php:140
 msgid "View QwikFix Services"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:180
+#: theme/page-templates/page-contact.php:173
 msgid "Address"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:224
-#: theme/page-templates/page-contact.php:228
+#: theme/page-templates/page-contact.php:217
+#: theme/page-templates/page-contact.php:221
 #, php-format
 msgid "Map for %s"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:252
+#: theme/page-templates/page-contact.php:245
 msgid "Send Us a Message"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:255
+#: theme/page-templates/page-contact.php:248
 msgid "Fill in the form and we will get back to you as soon as possible."
 msgstr ""
 
-#: theme/page-templates/page-contact.php:262
+#: theme/page-templates/page-contact.php:255
 msgid "Contact Nezer Motors"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:267
+#: theme/page-templates/page-contact.php:263
 msgid "Leave this blank"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:275
+#: theme/page-templates/page-contact.php:273
 msgid "Your Name"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:279
+#: theme/page-templates/page-contact.php:277
 msgid "John Kamau"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:285
+#: theme/page-templates/page-contact.php:283
 msgid "Email Address"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:289
+#: theme/page-templates/page-contact.php:287
 msgid "you@email.com"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:297
+#: theme/page-templates/page-contact.php:295
 msgid "Phone Number"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:300
+#: theme/page-templates/page-contact.php:298
 msgid "07XX XXX XXX"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:307
+#: theme/page-templates/page-contact.php:305
 msgid "Branch / Subject"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:312
+#: theme/page-templates/page-contact.php:310
 msgid "Select a branch or topic"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:314
+#: theme/page-templates/page-contact.php:312
 msgid "AutoCare Express — Mechanical, Engine, Suspension, Shocks"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:317
+#: theme/page-templates/page-contact.php:315
 msgid "QwikFix — Balancing, Alignment, Tyres, Batteries, Oil Change"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:320
+#: theme/page-templates/page-contact.php:318
 msgid "Products — Tyres, Batteries, Shocks, Lubricants, Accessories"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:323
+#: theme/page-templates/page-contact.php:321
 msgid "General Enquiry"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:330
+#: theme/page-templates/page-contact.php:328
 msgid "Vehicle (Optional)"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:333
+#: theme/page-templates/page-contact.php:331
 msgid "e.g. Toyota Corolla 2019, 1800cc"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:339
-msgid "Message"
-msgstr ""
-
-#: theme/page-templates/page-contact.php:344
+#: theme/page-templates/page-contact.php:342
 msgid "Describe what service you need or ask us anything…"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:363
+#: theme/page-templates/page-contact.php:361
 msgid "Send Message"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:372
+#: theme/page-templates/page-contact.php:370
 msgid "or reach us directly"
 msgstr ""
 
-#: theme/page-templates/page-contact.php:385
+#: theme/page-templates/page-contact.php:383
 msgid "Chat on WhatsApp"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:15
-msgid "QwikFix Nyeri | Wheel Balancing, Alignment, Tyres, Batteries & Oil Change | Shell Station"
-msgstr ""
-
-#: theme/page-templates/page-qwik-fix.php:16
-msgid "QwikFix at Shell Service Station, Nyeri-Nyahururu Road. Wheel balancing, alignment, oil change, batteries, tyre sales and car accessories. Call 0701 104 644. Open Mon–Sat 8AM–5PM."
-msgstr ""
-
-#: theme/page-templates/page-qwik-fix.php:55
+#: theme/page-templates/page-qwik-fix.php:47
 msgid "QwikFix at"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:57
+#: theme/page-templates/page-qwik-fix.php:49
 msgid "Shell"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:58
+#: theme/page-templates/page-qwik-fix.php:50
 msgid "Kingongo"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:75
+#: theme/page-templates/page-qwik-fix.php:67
 msgid "Book Service"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:103
+#: theme/page-templates/page-qwik-fix.php:95
 msgid "Why Choose QwikFix"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:109
+#: theme/page-templates/page-qwik-fix.php:101
 msgid "Modern Equipment"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:109
+#: theme/page-templates/page-qwik-fix.php:101
 msgid "Computerised alignment and balancing for precision results."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:110
+#: theme/page-templates/page-qwik-fix.php:102
 msgid "Shell Station"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:110
+#: theme/page-templates/page-qwik-fix.php:102
 msgid "Conveniently located at Shell Kingongo on the Nyahururu Road."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:111
+#: theme/page-templates/page-qwik-fix.php:103
 msgid "Wide Tyre Range"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:111
+#: theme/page-templates/page-qwik-fix.php:103
 msgid "Quality tyres for all vehicle sizes and categories in stock."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:112
+#: theme/page-templates/page-qwik-fix.php:104
 msgid "Battery Supply"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:112
+#: theme/page-templates/page-qwik-fix.php:104
 msgid "Batteries tested and fitted for all vehicle types on-site."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:131
+#: theme/page-templates/page-qwik-fix.php:123
 msgid "Services at a Glance"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:157
+#: theme/page-templates/page-qwik-fix.php:149
 msgid "QwikFix Services"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:159
+#: theme/page-templates/page-qwik-fix.php:151
 msgid "Fast, precise work using proper equipment at Shell Service Station, Nyeri-Nyahururu Road."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:165
+#: theme/page-templates/page-qwik-fix.php:157
 msgid "Dynamic balancing to eliminate vibration and extend tyre life."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:166
+#: theme/page-templates/page-qwik-fix.php:158
 msgid "All tyre sizes supported"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:166
+#: theme/page-templates/page-qwik-fix.php:158
 msgid "Static & dynamic balancing"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:166
+#: theme/page-templates/page-qwik-fix.php:158
 msgid "Weight placement accuracy"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:166
+#: theme/page-templates/page-qwik-fix.php:158
 msgid "Valve stem check"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:168
+#: theme/page-templates/page-qwik-fix.php:160
 msgid "Toe & camber correction"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:168
+#: theme/page-templates/page-qwik-fix.php:160
 msgid "Saloon & SUV alignment"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:168
+#: theme/page-templates/page-qwik-fix.php:160
 msgid "Post-alignment test drive"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:168
+#: theme/page-templates/page-qwik-fix.php:160
 msgid "Alignment report"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:170
+#: theme/page-templates/page-qwik-fix.php:162
 msgid "Mineral & synthetic oils"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:170
+#: theme/page-templates/page-qwik-fix.php:162
 msgid "Oil filter replacement"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:170
+#: theme/page-templates/page-qwik-fix.php:162
 msgid "Oil level optimisation"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:170
+#: theme/page-templates/page-qwik-fix.php:162
 msgid "Engine inspection"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:172
+#: theme/page-templates/page-qwik-fix.php:164
 msgid "Battery voltage testing"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:172
+#: theme/page-templates/page-qwik-fix.php:164
 msgid "Wide brand selection"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:172
-#: theme/page-templates/page-qwik-fix.php:174
+#: theme/page-templates/page-qwik-fix.php:164
+#: theme/page-templates/page-qwik-fix.php:166
 msgid "Professional fitting"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:172
+#: theme/page-templates/page-qwik-fix.php:164
 msgid "Old battery disposal"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:173
+#: theme/page-templates/page-qwik-fix.php:165
 msgid "Quality tyres supplied and professionally fitted for all vehicle types."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:174
+#: theme/page-templates/page-qwik-fix.php:166
 msgid "Wide brand range"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:174
+#: theme/page-templates/page-qwik-fix.php:166
 msgid "All vehicle sizes"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:174
+#: theme/page-templates/page-qwik-fix.php:166
 msgid "Tyre pressure check"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:175
+#: theme/page-templates/page-qwik-fix.php:167
 msgid "A selection of quality car accessories available in-store."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:176
+#: theme/page-templates/page-qwik-fix.php:168
 msgid "In-store browsing"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:176
+#: theme/page-templates/page-qwik-fix.php:168
 msgid "Quality brands"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:176
+#: theme/page-templates/page-qwik-fix.php:168
 msgid "Expert advice"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:176
+#: theme/page-templates/page-qwik-fix.php:168
 msgid "Competitive pricing"
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:217
-msgid "Photos from the QwikFix bay at Shell Kingongo. Add images to "
+#: theme/page-templates/page-qwik-fix.php:209
+msgid "Photos from the QwikFix bay at Shell Kingongo."
 msgstr ""
 
-#: theme/page-templates/page-qwik-fix.php:232
+#: theme/page-templates/page-qwik-fix.php:222
 msgid "Visit QwikFix Today"
 msgstr ""
 
@@ -1690,39 +2189,39 @@ msgstr ""
 msgid "Nezer Motors home"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:52
+#: theme/template-parts/layout/footer-content.php:50
 msgid "Nyeri's trusted automotive group. Two branches, expert technicians, genuine parts and honest service."
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:73
+#: theme/template-parts/layout/footer-content.php:71
 msgid "0733 204 672 (WhatsApp)"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:79
+#: theme/template-parts/layout/footer-content.php:77
 msgid "Social media links"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:83
+#: theme/template-parts/layout/footer-content.php:81
 msgid "Nezer Motors on Facebook"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:93
+#: theme/template-parts/layout/footer-content.php:91
 msgid "QwikFix Shell Kingongo on Instagram"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:252
+#: theme/template-parts/layout/footer-content.php:250
 msgid "Nezer Motors. All rights reserved."
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:255
+#: theme/template-parts/layout/footer-content.php:253
 msgid "Footer navigation"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:272
+#: theme/template-parts/layout/footer-content.php:270
 msgid "Sitemap"
 msgstr ""
 
-#: theme/template-parts/layout/footer-content.php:290
+#: theme/template-parts/layout/footer-content.php:288
 msgid "Back to top"
 msgstr ""
 
@@ -1734,51 +2233,51 @@ msgstr ""
 msgid "Nezer Motors — Home"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:70
+#: theme/template-parts/layout/header-content.php:68
 msgid "Colour theme"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:73
+#: theme/template-parts/layout/header-content.php:71
 msgid "System theme"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:74
+#: theme/template-parts/layout/header-content.php:72
 msgid "Use system theme"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:79
+#: theme/template-parts/layout/header-content.php:77
 msgid "Light mode"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:80
+#: theme/template-parts/layout/header-content.php:78
 msgid "Switch to light mode"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:89
+#: theme/template-parts/layout/header-content.php:87
 msgid "Dark mode"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:90
+#: theme/template-parts/layout/header-content.php:88
 msgid "Switch to dark mode"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:112
+#: theme/template-parts/layout/header-content.php:110
 msgid "Toggle colour theme"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:117
+#: theme/template-parts/layout/header-content.php:115
 msgid "System"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:124
+#: theme/template-parts/layout/header-content.php:122
 msgid "Open navigation menu"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:139
+#: theme/template-parts/layout/header-content.php:137
 msgid "Mobile navigation"
 msgstr ""
 
-#: theme/template-parts/layout/header-content.php:143
+#: theme/template-parts/layout/header-content.php:141
 msgid "Mobile navigation links"
 msgstr ""
 
