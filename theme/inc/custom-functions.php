@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
 define( 'NM_VERSION',  '1.0.0' );
 define( 'NM_DIR',      get_template_directory() );
 define( 'NM_URI',      get_template_directory_uri() );
-define( 'NM_EMAIL',    'info@nezermotors.com' );
+define( 'NM_EMAIL',    'sales@nezermotors.com' );
 define( 'NM_WA_NUM',   '254733204672' );
 
 /* ============================================================
