@@ -53,15 +53,22 @@ $qf = nm_branch( 'qwikfix' );
                         class="inline-flex px-3 py-1.5 rounded-full text-xs font-sub font-700 tracking-widest uppercase mb-6 bg-gold-500/10 dark:bg-gold-500/15 text-gold-600 dark:text-gold-400 border border-gold-500/20 dark:border-gold-500/30">
                         <?php esc_html_e( 'The Parent Company', 'nezer-motors' ); ?>
                     </span>
+
                     <h2 class="font-heading text-4xl sm:text-5xl font-700 mb-6 text-gray-900 dark:text-white">
                         <?php esc_html_e( 'Who We Are', 'nezer-motors' ); ?>
                     </h2>
+
                     <div class="space-y-4 font-body text-base leading-relaxed text-gray-600 dark:text-white/65">
-                        <p><?php esc_html_e( 'Nezer Motors is a Nyeri-based automotive group that owns and operates two vehicle service brands: AutoCare Express and QwikFix. Both branches serve drivers across Nyeri and the wider Central Kenya region with professional, reliable car care.', 'nezer-motors' ); ?>
+                        <p>
+                            <?php esc_html_e( 'Founded in 2014, Nezer Motors is a Nyeri-based automotive group that owns and operates two vehicle service brands: AutoCare Express and QwikFix. Both branches serve drivers across Nyeri and the wider Central Kenya region with professional, reliable car care.', 'nezer-motors' ); ?>
                         </p>
-                        <p><?php esc_html_e( 'Founded on the belief that vehicle owners deserve honest information, quality parts, and skilled technicians, Nezer Motors has built a reputation for consistent service. Whether you need a full engine overhaul or a quick wheel alignment, our teams handle it with care.', 'nezer-motors' ); ?>
+
+                        <p>
+                            <?php esc_html_e( 'Founded on the belief that vehicle owners deserve honest information, quality parts, and skilled technicians, Nezer Motors has built a reputation for consistent service. Whether you need a full engine overhaul or a quick wheel alignment, our teams handle it with care.', 'nezer-motors' ); ?>
                         </p>
-                        <p><?php esc_html_e( 'Each branch maintains its own specialist team, giving you access to a broader range of automotive expertise under one trusted group name.', 'nezer-motors' ); ?>
+
+                        <p>
+                            <?php esc_html_e( 'Each branch maintains its own specialist team, giving you access to a broader range of automotive expertise under one trusted group name.', 'nezer-motors' ); ?>
                         </p>
                     </div>
                 </div>
@@ -69,14 +76,14 @@ $qf = nm_branch( 'qwikfix' );
                 <!-- Values grid -->
                 <div class="grid grid-cols-2 gap-4" data-animate-stagger>
                     <?php
-        $values = [
-          [ 'icon' => '🤝', 'title' => __( 'Honest Service', 'nezer-motors' ), 'desc' => __( 'We tell you exactly what your vehicle needs — no upsells, no surprises.', 'nezer-motors' ) ],
-          [ 'icon' => '⚙️', 'title' => __( 'Quality Parts',  'nezer-motors' ), 'desc' => __( 'Genuine, approved components for every repair and service we carry out.', 'nezer-motors' ) ],
-          [ 'icon' => '🔧', 'title' => __( 'Skilled Techs',  'nezer-motors' ), 'desc' => __( 'Trained technicians with hands-on experience across all major vehicle makes.', 'nezer-motors' ) ],
-          [ 'icon' => '💰', 'title' => __( 'Fair Pricing',   'nezer-motors' ), 'desc' => __( 'Transparent pricing before work begins. No hidden charges, ever.', 'nezer-motors' ) ],
-        ];
-        foreach ( $values as $v ) :
-        ?>
+                    $values = [
+                    [ 'icon' => '🤝', 'title' => __( 'Honest Service', 'nezer-motors' ), 'desc' => __( 'We tell you exactly what your vehicle needs — no upsells, no surprises.', 'nezer-motors' ) ],
+                    [ 'icon' => '⚙️', 'title' => __( 'Quality Parts',  'nezer-motors' ), 'desc' => __( 'Genuine, approved components for every repair and service we carry out.', 'nezer-motors' ) ],
+                    [ 'icon' => '🔧', 'title' => __( 'Skilled Techs',  'nezer-motors' ), 'desc' => __( 'Trained technicians with hands-on experience across all major vehicle makes.', 'nezer-motors' ) ],
+                    [ 'icon' => '💰', 'title' => __( 'Fair Pricing',   'nezer-motors' ), 'desc' => __( 'Transparent pricing before work begins. No hidden charges.', 'nezer-motors' ) ],
+                    ];
+                    foreach ( $values as $v ) :
+                    ?>
                     <div class="nm-card p-6 rounded-2xl">
                         <div class="text-3xl mb-3" aria-hidden="true"><?php echo esc_html( $v['icon'] ); ?></div>
                         <h3 class="font-heading text-xl font-700 mb-2 text-gray-900 dark:text-white">
