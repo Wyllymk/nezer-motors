@@ -331,22 +331,31 @@ function nm_gallery_grid( string $branch_key, string $gallery_id ) : void {
 		? esc_html__( 'AutoCare Express workshop photos', 'nezer-motors' )
 		: esc_html__( 'QwikFix service bay photos', 'nezer-motors' );
 
-	/*
-	 * Only 2 landscape images available:
-	 * photo-1.png
-	 * photo-2.png
-	 */
-
-	$images = [
-		[
-			'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-1.avif",
-			'height' => 320,
-		],
-		[
-			'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-2.avif",
-			'height' => 320,
-		],
-	];
+	$images = $is_ac
+		? [
+			[
+				'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-1.avif",
+				'height' => 320,
+			],
+			[
+				'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-2.avif",
+				'height' => 320,
+			],
+			[
+				'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-3.avif",
+				'height' => 320,
+			],
+		]
+		: [
+			[
+				'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-1.avif",
+				'height' => 320,
+			],
+			[
+				'src'    => get_template_directory_uri() . "/assets/img/{$folder}/photo-2.avif",
+				'height' => 320,
+			],
+		];
 
 	echo '<div id="' . esc_attr( $gallery_id ) . '" class="nm-gallery-grid" role="list" aria-label="' . esc_attr( $label ) . '">';
 
@@ -354,7 +363,6 @@ function nm_gallery_grid( string $branch_key, string $gallery_id ) : void {
 
 		$photo_no = $index + 1;
 
-		/* translators: %1$s = branch name, %2$d = photo number */
 		$alt = sprintf(
 			esc_attr__( '%1$s — photo %2$d', 'nezer-motors' ),
 			$is_ac ? 'AutoCare Express' : 'QwikFix',
