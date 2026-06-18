@@ -38,6 +38,7 @@ defined( 'ABSPATH' ) || exit;
         content="car service Nyeri, auto care Nyeri Kenya, vehicle servicing Nyeri, Nezer Motors, AutoCare Express Nyeri, QuikFix Nyeri, wheel alignment Nyeri, tyre fitting Nyeri" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://nezermotors.com/" />
+    <meta name="google-site-verification" content="F76VOUhnmwj4YFousuUAGHVrVY1qBgT46bVSL1lBlXI" />
     <?php wp_head(); ?>
 </head>
 
