@@ -51,7 +51,7 @@ Or [deploy with the tool of your choice](https://underscoretw.com/docs/deploymen
 * [Keeping your theme up-to-date](https://underscoretw.com/docs/updating/)
   How to update (and whether or not you should)
 
-### Extras
+### Extras 
 
 * [On Tailwind and WordPress](https://underscoretw.com/docs/wordpress-tailwind/)  
   Understand how WordPress and Tailwind work together
