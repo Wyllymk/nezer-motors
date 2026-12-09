@@ -36,14 +36,8 @@ function nm_contact_log(
 ): int {
 	global $wpdb;
 
-	// Resolve real client IP (Cloudflare → X-Forwarded-For → REMOTE_ADDR)
-	$ip = '';
-	foreach ( [ 'HTTP_CF_CONNECTING_IP', 'HTTP_X_FORWARDED_FOR', 'REMOTE_ADDR' ] as $key ) {
-		if ( ! empty( $_SERVER[ $key ] ) ) {
-			$ip = trim( explode( ',', sanitize_text_field( wp_unslash( $_SERVER[ $key ] ) ) )[0] );
-			break;
-		}
-	}
+	// Client IP (proxy headers only when they are explicitly trusted).
+	$ip = nm_client_ip();
 
 	$ua = isset( $_SERVER['HTTP_USER_AGENT'] )
 		? substr( sanitize_text_field( wp_unslash( $_SERVER['HTTP_USER_AGENT'] ) ), 0, 255 )
@@ -102,6 +96,20 @@ function nm_contact_mark_sent( int $submission_id, string $field ): void {
 }
 
 /* ============================================================
+   HEADER HELPERS
+============================================================ */
+
+/**
+ * Strip characters that could inject extra mail headers.
+ *
+ * @param string $value Raw header value (subject or display name).
+ * @return string
+ */
+function nm_mail_clean_header( string $value ): string {
+	return trim( str_replace( array( "\r", "\n", "%0a", "%0d" ), ' ', $value ) );
+}
+
+/* ============================================================
    RECIPIENTS RESOLVER
 ============================================================ */
 
@@ -154,13 +162,15 @@ function nezer_motors_send_contact_email( array $data, int $submission_id = 0 ):
 		return false;
 	}
 
-	$subject = str_replace(
-		[ '{branch}', '{name}' ],
-		[ $data['branch'] ?? '', $data['name'] ?? '' ],
-		$s['notif_subject'] ?? '[Nezer Motors] New Enquiry — {branch}'
+	$subject = nm_mail_clean_header(
+		str_replace(
+			[ '{branch}', '{name}' ],
+			[ $data['branch'] ?? '', $data['name'] ?? '' ],
+			$s['notif_subject'] ?? '[Nezer Motors] New Enquiry — {branch}'
+		)
 	);
 
-	$from_name  = $s['from_name']  ?? 'Nezer Motors Website';
+	$from_name  = nm_mail_clean_header( $s['from_name'] ?? 'Nezer Motors Website' );
 	$from_email = $s['from_email'] ?? ( defined( 'NM_EMAIL' ) ? NM_EMAIL : get_option( 'admin_email' ) );
 
 	$headers = [
@@ -204,8 +214,8 @@ function nezer_motors_send_auto_reply(
 		return false;
 	}
 
-	$subject    = $s['reply_subject'] ?? 'Thank you for contacting Nezer Motors';
-	$from_name  = $s['from_name']     ?? 'Nezer Motors';
+	$subject    = nm_mail_clean_header( $s['reply_subject'] ?? 'Thank you for contacting Nezer Motors' );
+	$from_name  = nm_mail_clean_header( $s['from_name'] ?? 'Nezer Motors' );
 	$from_email = $s['from_email']    ?? ( defined( 'NM_EMAIL' ) ? NM_EMAIL : get_option( 'admin_email' ) );
 
 	$headers = [

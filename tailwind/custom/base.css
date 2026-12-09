@@ -19,6 +19,9 @@ button {
 	@apply cursor-pointer;
 }
 
-h1, h2, h3, h4 { 
-    @apply font-rajdhani-bold; 
+h1,
+h2,
+h3,
+h4 {
+	@apply font-heading font-bold;
 }

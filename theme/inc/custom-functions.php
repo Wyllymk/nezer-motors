@@ -19,6 +19,7 @@ define( 'NM_WA_NUM',   '254733204672' );
    2. INCLUDE FILES
 ============================================================ */
 require_once NM_DIR . '/inc/utilities.php';
+require_once NM_DIR . '/inc/seo.php'; // titles, meta description, canonical, Open Graph
 require_once NM_DIR . '/inc/admin-contact.php'; // DB, admin panel, settings
 require_once NM_DIR . '/inc/mail.php'; // email builders + DB helpers
 require_once NM_DIR . '/inc/ajax-contact.php'; // AJAX handler + wp_localize_script
@@ -247,3 +248,51 @@ remove_action( 'wp_head', 'rsd_link' );
 remove_action( 'wp_head', 'wlwmanifest_link' );
 remove_action( 'wp_head', 'wp_generator' );
 remove_action( 'wp_head', 'wp_shortlink_wp_head' );
+
+/* ============================================================
+   10. PERFORMANCE — preload the fonts used above the fold
+============================================================ */
+function nezer_motors_preload_fonts() {
+	$fonts = array(
+		'/assets/fonts/Rajdhani/Rajdhani-Bold.woff2',
+		'/assets/fonts/Barlow/Barlow-Regular.woff2',
+		'/assets/fonts/DM_Sans/DMSans-Variable.woff2',
+	);
+
+	foreach ( $fonts as $font ) {
+		printf(
+			'<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>' . "\n",
+			esc_url( NM_URI . $font )
+		);
+	}
+}
+add_action( 'wp_head', 'nezer_motors_preload_fonts', 2 );
+
+/* ============================================================
+   11. PERFORMANCE — drop block CSS this classic theme never uses
+============================================================ */
+function nezer_motors_dequeue_block_styles() {
+	wp_dequeue_style( 'classic-theme-styles' );
+}
+add_action( 'wp_enqueue_scripts', 'nezer_motors_dequeue_block_styles', 20 );
+
+/* ============================================================
+   12. SECURITY — basic hardening headers
+============================================================ */
+function nezer_motors_security_headers() {
+	if ( is_admin() || headers_sent() ) {
+		return;
+	}
+
+	$headers = array(
+		'X-Content-Type-Options' => 'nosniff',
+		'X-Frame-Options'        => 'SAMEORIGIN',
+		'Referrer-Policy'        => 'strict-origin-when-cross-origin',
+		'Permissions-Policy'     => 'geolocation=(), microphone=(), camera=()',
+	);
+
+	foreach ( (array) apply_filters( 'nezer_motors_security_headers', $headers ) as $name => $value ) {
+		header( $name . ': ' . $value );
+	}
+}
+add_action( 'send_headers', 'nezer_motors_security_headers' );

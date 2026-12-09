@@ -16,14 +16,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-// SEO meta
-add_action( 'wp_head', function () {
-	nm_seo_meta(
-		esc_html__( 'Nezer Motors | AutoCare Express & QwikFix — Vehicle Servicing in Nyeri, Kenya', 'nezer-motors' ),
-		esc_html__( 'Nezer Motors — Nyeri\'s trusted automotive group. AutoCare Express (mechanical repairs, engine overhaul, suspension, shocks) and QwikFix at Shell Station (alignment, tyres, batteries, oil change). Open Mon–Sat 8AM–5PM.', 'nezer-motors' )
-	);
-	nm_organization_schema();
-}, 5 );
+// Organization schema. Titles and meta tags come from inc/seo.php.
+add_action( 'wp_head', 'nm_organization_schema' );
 
 get_header();
 

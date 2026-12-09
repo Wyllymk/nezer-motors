@@ -265,7 +265,7 @@ if ( ! is_page( 'coming-soon' ) ) {
                         </a>
                     </li>
                     <li>
-                        <a href="<?php echo esc_url( home_url( '/sitemap.xml' ) ); ?>"
+                        <a href="<?php echo esc_url( home_url( '/wp-sitemap.xml' ) ); ?>"
                             class="font-body text-gray-400 dark:text-gray-500 text-sm hover:text-gray-700 dark:hover:text-gray-300 transition-colors">
                             <?php esc_html_e( 'Sitemap', 'nezer-motors' ); ?>
                         </a>

@@ -2,59 +2,89 @@
  * Custom `@font-face` rules
  *
  * These will be added immediately before Tailwind’s `base` layer.
+ *
+ * WOFF2 first (small + fast), TTF as fallback. `font-display: swap` stops
+ * text from being invisible while a font downloads.
+ *
+ * Each weight lives under ONE family name, so `font-700` on `.font-sub`
+ * picks the real Bold face instead of a fake bold.
  */
 @font-face {
-	font-family: "Rajdhani Medium";
-	src: url("assets/fonts/Rajdhani/Rajdhani-Medium.ttf") format("truetype");
+	font-family: "Rajdhani";
+	src:
+		url("assets/fonts/Rajdhani/Rajdhani-Medium.woff2") format("woff2"),
+		url("assets/fonts/Rajdhani/Rajdhani-Medium.ttf") format("truetype");
 	font-weight: 500;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Rajdhani SemiBold";
-	src: url("assets/fonts/Rajdhani/Rajdhani-SemiBold.ttf") format("truetype");
+	font-family: "Rajdhani";
+	src:
+		url("assets/fonts/Rajdhani/Rajdhani-SemiBold.woff2") format("woff2"),
+		url("assets/fonts/Rajdhani/Rajdhani-SemiBold.ttf") format("truetype");
 	font-weight: 600;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Rajdhani Bold";
-	src: url("assets/fonts/Rajdhani/Rajdhani-Bold.ttf") format("truetype");
+	font-family: "Rajdhani";
+	src:
+		url("assets/fonts/Rajdhani/Rajdhani-Bold.woff2") format("woff2"),
+		url("assets/fonts/Rajdhani/Rajdhani-Bold.ttf") format("truetype");
 	font-weight: 700;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Barlow Regular";
-	src: url("assets/fonts/Barlow/Barlow-Regular.ttf") format("truetype");
+	font-family: "Barlow";
+	src:
+		url("assets/fonts/Barlow/Barlow-Regular.woff2") format("woff2"),
+		url("assets/fonts/Barlow/Barlow-Regular.ttf") format("truetype");
 	font-weight: 400;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Barlow Medium";
-	src: url("assets/fonts/Barlow/Barlow-Medium.ttf") format("truetype");
+	font-family: "Barlow";
+	src:
+		url("assets/fonts/Barlow/Barlow-Medium.woff2") format("woff2"),
+		url("assets/fonts/Barlow/Barlow-Medium.ttf") format("truetype");
 	font-weight: 500;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Barlow SemiBold";
-	src: url("assets/fonts/Barlow/Barlow-SemiBold.ttf") format("truetype");
+	font-family: "Barlow";
+	src:
+		url("assets/fonts/Barlow/Barlow-SemiBold.woff2") format("woff2"),
+		url("assets/fonts/Barlow/Barlow-SemiBold.ttf") format("truetype");
 	font-weight: 600;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "Barlow Bold";
-	src: url("assets/fonts/Barlow/Barlow-Bold.ttf") format("truetype");
+	font-family: "Barlow";
+	src:
+		url("assets/fonts/Barlow/Barlow-Bold.woff2") format("woff2"),
+		url("assets/fonts/Barlow/Barlow-Bold.ttf") format("truetype");
 	font-weight: 700;
 	font-style: normal;
+	font-display: swap;
 }
 
 @font-face {
-	font-family: "DM Sans Variable";
-	src: url("assets/fonts/DM-Sans/DMSans-VariableFont_opsz,wght.ttf") format("truetype");
+	font-family: "DM Sans";
+	src:
+		url("assets/fonts/DM_Sans/DMSans-Variable.woff2") format("woff2"),
+		url("assets/fonts/DM_Sans/DMSans-VariableFont_opsz,wght.ttf")
+			format("truetype");
 	font-weight: 100 900;
 	font-style: normal;
 	font-display: swap;

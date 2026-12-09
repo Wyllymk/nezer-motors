@@ -438,32 +438,48 @@ function nm_lightbox() : void {
 }
 
 /* ============================================================
-   SEO HELPERS
+   CLIENT IP
 ============================================================ */
 
 /**
- * Outputs Open Graph and Twitter card meta tags for a page.
+ * Returns the visitor IP address.
  *
- * @param string $title       Page title.
- * @param string $description Page description.
- * @param string $image_url   Absolute URL to OG image.
+ * Only REMOTE_ADDR is trusted by default: proxy headers can be faked by
+ * anyone, which would let a bot skip rate limiting. Set a reverse proxy
+ * with the `nezer_motors_trusted_proxy_headers` filter when the site runs
+ * behind Cloudflare or a load balancer.
+ *
+ * @return string
  */
-function nm_seo_meta( string $title = '', string $description = '', string $image_url = '' ) : void {
-	$title = $title ?: get_bloginfo( 'name' );
-	$desc  = $description ?: get_bloginfo( 'description' );
-	$img   = $image_url   ?: get_template_directory_uri() . '/assets/img/og-default.jpg';
-	$url   = esc_url( get_permalink() ?: home_url() );
+function nm_client_ip() : string {
+	$headers = array( 'REMOTE_ADDR' );
 
-	echo '<meta property="og:type" content="website">' . "\n";
-	echo '<meta property="og:url" content="' . esc_url( $url ) . '">' . "\n";
-	echo '<meta property="og:title" content="' . esc_attr( $title ) . '">' . "\n";
-	echo '<meta property="og:description" content="' . esc_attr( $desc ) . '">' . "\n";
-	echo '<meta property="og:image" content="' . esc_url( $img ) . '">' . "\n";
-	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
-	echo '<meta name="twitter:title" content="' . esc_attr( $title ) . '">' . "\n";
-	echo '<meta name="twitter:description" content="' . esc_attr( $desc ) . '">' . "\n";
-	echo '<meta name="twitter:image" content="' . esc_url( $img ) . '">' . "\n";
+	if ( apply_filters( 'nezer_motors_trusted_proxy_headers', false ) ) {
+		$headers = array( 'HTTP_CF_CONNECTING_IP', 'HTTP_X_FORWARDED_FOR', 'REMOTE_ADDR' );
+	}
+
+	foreach ( $headers as $key ) {
+		if ( empty( $_SERVER[ $key ] ) ) {
+			continue;
+		}
+
+		$raw = sanitize_text_field( wp_unslash( $_SERVER[ $key ] ) );
+		$ips = array_filter( array_map( 'trim', explode( ',', $raw ) ) );
+
+		foreach ( $ips as $ip ) {
+			if ( filter_var( $ip, FILTER_VALIDATE_IP ) ) {
+				return $ip;
+			}
+		}
+	}
+
+	return '';
 }
+
+/* ============================================================
+   SEO HELPERS
+   (meta tags and titles live in inc/seo.php)
+============================================================ */
 
 /**
  * Outputs LocalBusiness JSON-LD for a given branch.

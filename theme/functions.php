@@ -17,7 +17,7 @@ if ( ! defined( 'NEZER_MOTORS_VERSION' ) ) {
 	 * to create your production build, the value below will be replaced in the
 	 * generated zip file with a timestamp, converted to base 36.
 	 */
-	define( 'NEZER_MOTORS_VERSION', '0.1.0' );
+	define( 'NEZER_MOTORS_VERSION', '0.2.0' );
 }
 
 if ( ! defined( 'NEZER_MOTORS_TYPOGRAPHY_CLASSES' ) ) {
@@ -225,3 +225,8 @@ require get_template_directory() . '/inc/template-functions.php';
  * Functions which enhance the theme by hooking into WordPress.
  */
 require get_template_directory() . '/inc/custom-functions.php';
+
+/**
+ * One-click theme updates from GitHub releases.
+ */
+require get_template_directory() . '/inc/updater.php';
